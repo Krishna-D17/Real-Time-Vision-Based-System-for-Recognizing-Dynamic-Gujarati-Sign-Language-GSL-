@@ -1,0 +1,9 @@
+tensorflow==2.15.0
+numpy
+opencv-python
+mediapipe
+scikit-learn
+matplotlib
+pandas
+fastapi
+uvicorn
